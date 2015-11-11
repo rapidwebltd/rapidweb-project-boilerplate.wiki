@@ -82,6 +82,7 @@ layout_inc/head-script.php
 layout_inc/header.php
 layout_inc/nav.php
 layout_inc/footer.php
+layout_inc/footer-script.php
 less/
 public/css/
 public/js/
@@ -96,7 +97,19 @@ styleguide.php
 
 1. Setup blank.php page template:
 ```
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<?php require($_SERVER['DOCUMENT_ROOT'].'/layout_inc/head-script.php'); ?>
+		<title></title>
+	</head>
+	<body>
+		<?php require($_SERVER['DOCUMENT_ROOT'].'/layout_inc/header.php'); ?>
 
+
+		<?php require($_SERVER['DOCUMENT_ROOT'].'/layout_inc/footer.php'); ?>		
+	</body>
+</html>
 ```
 
 1. Ensure there is a master, testing & dev branch setup in the repository. 
