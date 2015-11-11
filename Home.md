@@ -11,7 +11,8 @@
 `npm install <GULP TASK 1> <GULP TASK 2> --save-dev`
 
 1. Setup your gulpfile:
-`/*Project Vars*/
+`
+/*Project Vars*/
 var html_dir = ['./*.html', './*.php', './**/*.html', './**/*.php'],
     less_dir = ['./less/style.less'],
     js_dir = ['./js/*.js'],
@@ -70,6 +71,7 @@ gulp.task('minify-js', function() {
         .pipe(cat('scripts.js'))
         .pipe(gulp.dest(js_output_dir));
 });
+
 `
 
 1. Setup default file structure:
