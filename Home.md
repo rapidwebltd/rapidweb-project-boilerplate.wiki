@@ -15,7 +15,10 @@
 /*Project Vars*/
 var html_dir = ['./*.html', './*.php', './**/*.html', './**/*.php'],
     less_dir = ['./less/style.less'],
-    js_dir = ['./js/*.js'],
+    js_dir = ['./bower_components/jquery/dist/jquery.min.js', 
+    './bower_components/bootstrap/js/ie10-viewport-bug-workaround.js', 
+    './bower_components/bootstrap/dist/js/bootstrap.min.js',
+    './js/scripts.js'],
     js_output_dir = './public/js',
     css_dir = './public/css',
     php_dir = ['./*.php', './**/*.php'];
@@ -51,9 +54,12 @@ gulp.task('watch', function() {
 	});
 
 	gulp.watch(js_dir).on('change', function(file) {
-	    return gulp.src(file.path)
-		        .pipe(jshint());
-	});
+        return gulp.src(js_dir)
+        .pipe(jshint.reporter('jshint-stylish'))
+        .pipe(uglify())
+        .pipe(cat('scripts.min.js'))
+        .pipe(gulp.dest(js_output_dir));
+         });
 });
 
 /*JS Lint*/
@@ -63,14 +69,7 @@ gulp.task('jshint', function() {
     .pipe(jshint.reporter('jshint-stylish'));
 });
 
-gulp.task('minify-js', function() {
-    return gulp.src(js_dir)
-        .pipe(jshint())
-        .pipe(jshint.reporter('jshint-stylish'))
-        .pipe(uglify())
-        .pipe(cat('scripts.js'))
-        .pipe(gulp.dest(js_output_dir));
-});
+
 
 ```
 
@@ -114,6 +113,13 @@ styleguide.php
 
 1. Ensure there is a master, testing & dev branch setup in the repository. 
 `git checkout -b <BRANCH NAME>`
+
+1. For Font Awesome integration ensure the following line is added to /less/variables.less for font dependency.  Path needs to be relative to compiled stylesheet.
+
+```
+//** fonts path for font awesome
+@fa-font-path:  "../../bower_components/font-awesome/fonts";
+```
 
 1. Once initial project work as been setup then ensure the `README.md` is setup with the following code blocks filled out:
 
