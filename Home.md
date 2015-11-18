@@ -8,7 +8,7 @@
 `bower install bootstrap fontawesome` 
 
 1. Install the recommended gulp tasks:
-`npm install <GULP TASK 1> <GULP TASK 2> --save-dev`
+`npm install gulp gulp-less less-plugin-clean-css gulp-watch gulp-bootlint gulp-uglify gulp-jshint jshint-stylish gulp-concat --save-dev`
 
 1. Setup your gulpfile:
 ```
