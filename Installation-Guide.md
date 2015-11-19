@@ -4,13 +4,21 @@
 * bower (`sudo npm install -g bower`)
 
 # Installation
-1) Ensure that bootstrap, font-awesome and other project-specific front-end dependencies are installed:
-`bower install bootstrap fontawesome` 
 
-2) Install the recommended gulp tasks:
-`npm install gulp gulp-less less-plugin-clean-css gulp-watch gulp-bootlint gulp-uglify gulp-jshint jshint-stylish gulp-concat --save-dev`
+## Bower Packages
+Ensure that bootstrap, font-awesome and other project-specific front-end dependencies are installed:
+```
+bower install bootstrap fontawesome
+``` 
 
-3) Setup default file structure:
+## Gulp tasks 
+Install the recommended gulp tasks:
+```
+npm install gulp gulp-less less-plugin-clean-css gulp-watch gulp-bootlint gulp-uglify gulp-jshint jshint-stylish gulp-concat --save-dev
+```
+
+## File Structure
+Setup default file structure:
 
 ```
 layout/
@@ -30,8 +38,8 @@ styletile.php
 styleguide.php
 
 ```
-
-4) Setup blank.php page template:
+## Blank template
+Setup blank.php page template:
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -48,17 +56,21 @@ styleguide.php
 </html>
 ```
 
-5) Ensure there is a master, testing & dev branch setup in the repository. 
+## Git Branches
+Ensure there is a master, testing & dev branch setup in the repository. 
 `git checkout -b <BRANCH NAME>`
 
-6) For Font Awesome integration ensure the following line is added to /less/variables.less for font dependency.  Path needs to be relative to compiled stylesheet.
+## Path corrections
+For Font Awesome integration ensure the following line is added to /less/variables.less for font dependency.  Path needs to be relative to compiled stylesheet.
 
 ```
 //** fonts path for font awesome
 @fa-font-path:  "../../bower_components/font-awesome/fonts";
 ```
 
-7) Once initial project work as been setup then ensure the `README.md` is setup with the following code blocks filled out:
+## Readme template
+
+Once initial project work as been setup then ensure the `README.md` is setup with the following code blocks filled out:
 
 ```
 # <Project Name>
