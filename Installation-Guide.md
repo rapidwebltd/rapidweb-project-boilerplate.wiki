@@ -16,7 +16,12 @@ Install the recommended gulp tasks:
 ```
 npm install gulp gulp-less less-plugin-clean-css gulp-watch gulp-bootlint gulp-uglify gulp-jshint jshint-stylish gulp-concat --save-dev
 ```
-
+### Available Gulp Tasks
+* `gulp watch` - Bootlint files, Compiles LESS or JS lint (And minify!) on file changes
+* `gulp less` - Compiles LESS files
+* `gulp bootlint` - Run Bootlint on HTML/PHP files
+* `gulp jshint` - Run jshint on JS files 
+ 
 ## File Structure
 Setup default file structure:
 
