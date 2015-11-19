@@ -58,7 +58,9 @@ Setup blank.php page template:
 
 ## Git Branches
 Ensure there is a master, testing & dev branch setup in the repository. 
-`git checkout -b <BRANCH NAME>`
+```
+git checkout -b <BRANCH NAME>
+```
 
 ## Path corrections
 For Font Awesome integration ensure the following line is added to /less/variables.less for font dependency.  Path needs to be relative to compiled stylesheet.
