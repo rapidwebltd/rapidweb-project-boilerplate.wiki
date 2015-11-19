@@ -7,10 +7,10 @@
 1. Ensure that bootstrap, font-awesome and other project-specific front-end dependencies are installed:
 `bower install bootstrap fontawesome` 
 
-1. Install the recommended gulp tasks:
+2. Install the recommended gulp tasks:
 `npm install gulp gulp-less less-plugin-clean-css gulp-watch gulp-bootlint gulp-uglify gulp-jshint jshint-stylish gulp-concat --save-dev`
 
-1. Setup your gulpfile:
+3. Setup your gulpfile:
 ```
 /*Project Vars*/
 var html_dir = ['./*.html', './*.php', './**/*.html', './**/*.php'],
@@ -73,7 +73,7 @@ gulp.task('jshint', function() {
 
 ```
 
-1. Setup default file structure:
+4. Setup default file structure:
 
 ```
 layout/
@@ -94,7 +94,7 @@ styleguide.php
 
 ```
 
-1. Setup blank.php page template:
+5. Setup blank.php page template:
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -111,17 +111,17 @@ styleguide.php
 </html>
 ```
 
-1. Ensure there is a master, testing & dev branch setup in the repository. 
+6. Ensure there is a master, testing & dev branch setup in the repository. 
 `git checkout -b <BRANCH NAME>`
 
-1. For Font Awesome integration ensure the following line is added to /less/variables.less for font dependency.  Path needs to be relative to compiled stylesheet.
+7. For Font Awesome integration ensure the following line is added to /less/variables.less for font dependency.  Path needs to be relative to compiled stylesheet.
 
 ```
 //** fonts path for font awesome
 @fa-font-path:  "../../bower_components/font-awesome/fonts";
 ```
 
-1. Once initial project work as been setup then ensure the `README.md` is setup with the following code blocks filled out:
+8. Once initial project work as been setup then ensure the `README.md` is setup with the following code blocks filled out:
 
 ```
 # <Project Name>
