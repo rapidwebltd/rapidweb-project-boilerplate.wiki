@@ -21,6 +21,8 @@ npm install gulp gulp-less less-plugin-clean-css gulp-watch gulp-bootlint gulp-u
 * `gulp less` - Compiles LESS files
 * `gulp bootlint` - Run Bootlint on HTML/PHP files
 * `gulp jshint` - Run jshint on JS files 
+* `gulp js-build` - Build JavaScript
+* `gulp js-build-dev` - Build JavaScript but keep the code unminifed (For debugging purposes during development) 
  
 ## File Structure
 Setup default file structure:
