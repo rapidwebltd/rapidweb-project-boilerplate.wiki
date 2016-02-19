@@ -14,8 +14,17 @@ bower install bootstrap fontawesome
 ## Gulp tasks 
 Install the recommended gulp tasks:
 ```
-npm install gulp gulp-less less-plugin-clean-css gulp-watch gulp-bootlint gulp-uglify gulp-jshint jshint-stylish gulp-concat --save-dev
+npm install gulp gulp-less less-plugin-clean-css gulp-watch gulp-bootlint gulp-uglify jshint gulp-jshint jshint-stylish gulp-concat --save-dev
 ```
+
+*Note: * If you are in a virtualised environment that doesn't support symlinks add:
+
+```
+--no-bin-link
+``` 
+
+To the end of the above command.
+
 ### Available Gulp Tasks
 * `gulp watch` - Bootlint files, Compiles LESS or JS lint (And minify!) on file changes
 * `gulp less` - Compiles LESS files
