@@ -17,7 +17,7 @@ Install the recommended gulp tasks:
 npm install gulp gulp-less less-plugin-clean-css gulp-watch gulp-bootlint gulp-uglify jshint gulp-jshint jshint-stylish gulp-concat --save-dev
 ```
 
-*Note: * If you are in a virtualised environment that doesn't support symlinks add:
+**Note:** If you are in a virtualised environment that doesn't support symlinks add:
 
 ```
 --no-bin-link
