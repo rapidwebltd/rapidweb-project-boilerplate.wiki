@@ -8,13 +8,13 @@
 ## Bower Packages
 Ensure that bootstrap, font-awesome and other project-specific front-end dependencies are installed:
 ```
-bower install bootstrap fontawesome
+bower install
 ``` 
 
 ## Gulp tasks 
 Install the recommended gulp tasks:
 ```
-npm install gulp gulp-less less-plugin-clean-css gulp-watch gulp-bootlint gulp-uglify jshint gulp-jshint jshint-stylish gulp-concat --save-dev
+npm install
 ```
 
 **Note:** If you are in a virtualised environment that doesn't support symlinks add:
@@ -31,7 +31,8 @@ To the end of the above command.
 * `gulp bootlint` - Run Bootlint on HTML/PHP files
 * `gulp jshint` - Run jshint on JS files 
 * `gulp js-build` - Build JavaScript
-* `gulp js-build-dev` - Build JavaScript but keep the code unminifed (For debugging purposes during development) 
+* `gulp images` - Optimise images
+* `gulp js-build-dev` - Build JavaScript but keep the code minified (For debugging purposes during development) 
  
 ## File Structure
 Setup default file structure:
@@ -95,7 +96,7 @@ Once initial project work as been setup then ensure the `README.md` is setup wit
 
 # Installation
 ## Gulp Tasks
-`npm install --save-dev`
+`npm install `
 
 ## Bower Packages
 `bower install`
